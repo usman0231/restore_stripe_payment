@@ -1,0 +1,34 @@
+*Get stripe secret key from env
+*Define date range (last 2 days)
+
+*Fetch all payment intents / charges from Stripe for last 2 days
+*Loop through each Stripe record
+
+*Check if required metadata exists
+*If metadata does not exist, skip the record
+
+*Check in DB if payment_intent_id or charge_id already exists
+*If exists, skip the record
+
+*Get payment intent details (if required)
+
+*Check donor in donors table by email and last name
+*If donor exists, get donor_id
+*If donor does not exist, create new donor and get donor_id
+
+*Insert transaction into transactions table
+
+*Insert all line items into transaction_details table
+
+*Check each line item frequency
+*If line item is monthly or yearly OR freq = 1 or freq = 2
+*Insert schedule into schedules table
+
+*Log success or failure for each record
+
+
+Tech:
+Node js for stripe data handling
+PHP for db working
+
+
